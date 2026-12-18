@@ -5,7 +5,7 @@
 > I help engineering teams design, deliver, and scale OutSystems solutions that move the business — not just ship the build.
 
 *Canonical URL: https://antoniopereirabuilds.github.io/*
-*Last generated: 2026-07-30*
+*Last generated: 2026-12-18*
 
 ## Summary
 
@@ -24,7 +24,7 @@ Senior OutSystems Solution Architect with a decade of experience designing, deli
 - **10+** — Years in software
 - **Since 2022** — OutSystems Champion
 - **50+** — Assets on OutSystems Forge (O11 & ODC)
-- **10** — OutSystems credentials
+- **11** — OutSystems credentials
 
 ## Honors
 
@@ -268,6 +268,7 @@ Verifiable at https://www.outsystems.com/profile/olcy67xggw/
 
 ### Specializations
 
+- Agentic AI Specialist (ODC) — Dec 2026
 - Architecture Specialist (ODC) — Oct 2024
 - Architecture Specialist (O11) — Aug 2022
 
@@ -408,7 +409,7 @@ OutSystems Champion is a select community recognition awarded by OutSystems to a
 
 ### What OutSystems credentials does António hold?
 
-10 active OutSystems credentials: 6 certifications (Associate Developer ODC, Associate Developer O11, Expert Traditional Web Developer O11, Tech Lead O11, Professional Traditional Web Developer O11, Associate Traditional Web Developer O11), 2 specializations (Architecture Specialist ODC, Architecture Specialist O11), and 2 commercial credentials (OutSystems Associate Sales, OutSystems Associate Pre-Sales). All verifiable at https://www.outsystems.com/profile/olcy67xggw/.
+11 active OutSystems credentials: 6 certifications (Associate Developer ODC, Associate Developer O11, Expert Traditional Web Developer O11, Tech Lead O11, Professional Traditional Web Developer O11, Associate Traditional Web Developer O11), 3 specializations (Agentic AI Specialist ODC, Architecture Specialist ODC, Architecture Specialist O11), and 2 commercial credentials (OutSystems Associate Sales, OutSystems Associate Pre-Sales). All verifiable at https://www.outsystems.com/profile/olcy67xggw/.
 
 ### How many years of experience does António have?
 

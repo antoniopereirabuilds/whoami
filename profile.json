@@ -285,6 +285,12 @@
       "url": "https://www.outsystems.com/profile/olcy67xggw/"
     },
     {
+      "name": "Agentic AI Specialist (ODC) — Specialization",
+      "date": "2026-12-16",
+      "issuer": "OutSystems",
+      "url": "https://www.outsystems.com/profile/olcy67xggw/"
+    },
+    {
       "name": "Architecture Specialist (ODC) — Specialization",
       "date": "2024-10-31",
       "issuer": "OutSystems",
@@ -400,7 +406,7 @@
   "meta": {
     "canonical": "https://antoniopereirabuilds.github.io/profile.json",
     "version": "1.0.0",
-    "lastModified": "2026-07-30",
+    "lastModified": "2026-12-18",
     "x_selectedClients": [
       {
         "industry": "Public sector",
