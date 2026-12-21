@@ -5,7 +5,7 @@
 > I help engineering teams design, deliver, and scale OutSystems solutions that move the business — not just ship the build.
 
 *Canonical URL: https://antoniopereirabuilds.github.io/*
-*Last generated: 2026-12-18*
+*Last generated: 2026-12-21*
 
 ## Summary
 
