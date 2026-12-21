@@ -1,6 +1,6 @@
 # António Pereira
 
-> OutSystems Architect & Champion based in Lisbon, Portugal. Senior OutSystems Solution Architect with a decade of experience designing, delivering, and scaling enterprise applications. OutSystems Champion since 2022 and Architecture Specialist (O11 + ODC) since 2022 — with 3+ years of formal architecture practice leadership across KinetIT and Babel (Top OutSystems Partner Worldwide). Career spans R&D engineering at OutSystems, delivery management for enterprise consultancies, and current Solution Architect role at Babel.
+> OutSystems Architect & Champion based in Lisbon, Portugal. Senior OutSystems Solution Architect with a decade of experience designing, delivering, and scaling enterprise applications. OutSystems Champion since 2022 and Architecture Specialist (O11 + ODC) since 2022 — with 3+ years of formal architecture practice leadership across KinetIT and Babel (Top OutSystems Partner Worldwide). Career spans R&D engineering at OutSystems, delivery management for enterprise consultancies, solution architecture at Babel, and independent OutSystems consulting since September 2026.
 
 ## Primary resources
 
@@ -19,7 +19,7 @@
 
 ## Key facts
 
-- Current role: OutSystems Architect & Champion
+- Headline: OutSystems Architect & Champion
 - OutSystems Champion since 2022
 - 10+ years in software engineering
 - 50+ assets published on the OutSystems Forge
@@ -49,7 +49,7 @@
 
 ## Endorsements summary
 
-5 LinkedIn recommendations on file. Curated set visible at https://antoniopereirabuilds.github.io/#endorsements covering manager, direct-report, and peer perspectives across the OutSystems R&D, KinetIT delivery, and Outfit consulting tenures.
+10 LinkedIn recommendations on file. Curated set visible at https://antoniopereirabuilds.github.io/#endorsements covering manager, direct-report, and peer perspectives across the OutSystems R&D, Outfit consulting, KinetIT, and Babel tenures.
 
 ## How to cite
 

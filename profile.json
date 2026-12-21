@@ -6,7 +6,7 @@
     "image": "https://antoniopereirabuilds.github.io/portrait.jpg",
     "email": "antonio.pereira.professional@outlook.com",
     "url": "https://antoniopereirabuilds.github.io/",
-    "summary": "Senior OutSystems Solution Architect with a decade of experience designing, delivering, and scaling enterprise applications. OutSystems Champion since 2022 and Architecture Specialist (O11 + ODC) since 2022 — with 3+ years of formal architecture practice leadership across KinetIT and Babel (Top OutSystems Partner Worldwide). Career spans R&D engineering at OutSystems, delivery management for enterprise consultancies, and current Solution Architect role at Babel.",
+    "summary": "Senior OutSystems Solution Architect with a decade of experience designing, delivering, and scaling enterprise applications. OutSystems Champion since 2022 and Architecture Specialist (O11 + ODC) since 2022 — with 3+ years of formal architecture practice leadership across KinetIT and Babel (Top OutSystems Partner Worldwide). Career spans R&D engineering at OutSystems, delivery management for enterprise consultancies, solution architecture at Babel, and independent OutSystems consulting since September 2026.",
     "location": {
       "city": "Lisbon",
       "region": "Lisbon",
@@ -32,11 +32,20 @@
   },
   "work": [
     {
+      "name": "Freelance",
+      "position": "OutSystems Consultant",
+      "location": "Lisbon, Portugal",
+      "startDate": "2026-09",
+      "summary": "Independent OutSystems consultant.",
+      "highlights": []
+    },
+    {
       "name": "Babel",
       "position": "Architect · LowCode",
       "url": "https://www.babelgroup.com/",
       "location": "Lisbon, Portugal",
       "startDate": "2025-09",
+      "endDate": "2026-09",
       "summary": "Architected OutSystems solutions for the Portuguese securities/capital-markets regulator, ensuring compliance with supervisory and reporting requirements over regulated entities.",
       "highlights": [
         "Defined OutSystems solution architecture for CMVM projects, ensuring compliance with regulatory requirements for capital markets and securities oversight.",
@@ -48,10 +57,11 @@
     },
     {
       "name": "Babel",
-      "position": "OutSystems Architect · Practice & cross-engagement support",
+      "position": "OutSystems Lead Architect · Practice & cross-engagement support",
       "url": "https://www.babelgroup.com/",
       "location": "Lisbon, Portugal",
       "startDate": "2024-06",
+      "endDate": "2026-09",
       "summary": "Architectural leadership across Babel's OutSystems practice in parallel with named client engagements — cross-account audits, pre-sales architecture, mentoring, and contribution to firm-wide platform recognition.",
       "highlights": [
         "Helped position Babel as a Top OutSystems Partner Worldwide and the #1 OutSystems Partner in Portugal during this tenure.",
@@ -383,6 +393,26 @@
   ],
   "references": [
     {
+      "name": "Ricardo Candeias — B2B Marketing Manager",
+      "reference": "I had the pleasure of working closely with António at Babel, where we collaborated on several initiatives around OutSystems.\n\nAs a Solutions Architect and OutSystems Champion, António combines strong technical expertise with a great ability to communicate complex topics in a clear and accessible way. Across events, partner initiatives, content and other joint activities, I could always count on his knowledge, availability and collaborative approach.\n\nMore than a great technical professional, António is someone who is genuinely easy to work with: proactive, reliable and always willing to contribute to making things happen.\n\nIt was a pleasure working alongside him, and I would gladly recommend António to any team looking for strong OutSystems expertise combined with a truly collaborative mindset."
+    },
+    {
+      "name": "Carlos Alexandrino — Strategic Delivery Director, Moxie",
+      "reference": "I had the privilege of working directly with António Pereira for around seven years, from 2019 to 2026 at KinetIT/Babel, where I worked mainly as Delivery Director and António was part of my direct team.\n\nThroughout this journey, António took on several responsibilities, from Tech Lead and Delivery Manager to becoming one of our key Architects in recent years. In every role, he showed outstanding commitment, technical expertise, and a consistent focus on creating robust, high-quality solutions truly aligned with product and client needs.\n\nAt KinetIT, he also played a very important role in the OutSystems Success initiative, a cross-functional team focused on supporting the success of both projects and people. He actively contributed to technical support for project teams, training programmes, and the continuous evolution of our practices.\n\nWhat I value most about António, however, goes beyond his technical ability. He is someone who gets involved, looks at the company as a whole, and constantly aims to raise the bar. He challenged me, pushed me to do better, and was a source of support during the most demanding moments. His contribution was fundamental to helping us consistently rank among the top OutSystems partners worldwide.\n\nI am deeply grateful for the years we worked together and for the growth we experienced as people, professionals, and organisations. I am certain António will continue to be a key asset to every company and team fortunate enough to benefit from his talent and dedication."
+    },
+    {
+      "name": "Nélio Dionísio — Senior OutSystems Developer",
+      "reference": "It is a true privilege to write this recommendation for António.\n\nDuring our time working together at Babel, he was much more than a manager; he was an outstanding leader, a dedicated mentor, and a great friend. Over his 7 years with the company, he consistently fostered a fantastic work environment, always ready to tackle daily challenges as a team and support those around him.\n\nI can confidently say he was a leader of excellence who truly brought out the best in his colleagues. It was an absolute pleasure to work alongside him, and he will be deeply missed by the team.\n\nAny organization would be incredibly lucky to have António, and I wish him the absolute best in his future professional endeavors."
+    },
+    {
+      "name": "Tiago Neto — IT Project Manager",
+      "reference": "Working with António means working with someone who genuinely enjoys technology and has a deep understanding of how things work.\n\nAs an OutSystems Architect, António has extensive knowledge of the platform and a strong ability to design solutions with the bigger picture in mind. What has always stood out to me, however, is that his technical expertise goes far beyond OutSystems. He has a genuine curiosity for technology, solid knowledge of Artificial Intelligence, and is constantly exploring new technologies, architectures, and approaches to solving complex problems.\n\nBeyond his technical expertise, António is an excellent colleague — always willing to share knowledge, exchange ideas, challenge different perspectives, and help find the right solution, even when the challenge goes beyond his usual area of expertise.\n\nHe is the kind of professional who brings real value to any team, not only because of what he already knows, but also because of his constant drive to learn, explore, and evolve. I would highly recommend António to any team or organisation."
+    },
+    {
+      "name": "João Gomes da Silva — OutSystems Developer, Babel",
+      "reference": "I had the pleasure of working with António at Kinet IT and Babel, and he was one of the people who had the biggest impact on my development as an OutSystems developer when I was just getting started.\n\nWhen I was starting out, he taught me most of what I know about OutSystems, especially on the Reactive side, as well as things like client-side and server-side security and architecture. What I appreciated most was that he never just showed me how to do something — he took the time to explain why it should be done that way, which helped me build a much stronger foundation as a developer.\n\nBeyond the technical side, he has also been an excellent mentor and manager. I always appreciated his guidance, trust, and willingness to challenge me to improve.\n\nI'm really grateful for everything he's taught me and for the support he's given me over the years, and I would happily recommend him to anyone lucky enough to work with him."
+    },
+    {
       "name": "Paulo Ribeiro — Senior Technical Writer, OutSystems",
       "reference": "António is a very proactive and responsible professional. He has incredible people skills that he continually leverages to contribute to the success of his team.\n\nI had the pleasure of leading António in the role of technical writer for over eight months and was constantly appeased with António's autonomy and critical thinking in delving into the increasingly complex tasks that he tackled over this time.\n\nAntónio left no stone unturned while researching and investigating new subjects. He used a rather systematic approach that involved liaising with the development teams, studying how the competitors tackled similar problems, and always rolling up his sleeves to try things for himself.\n\nThis meant that António would build very solid and clear mental models of the subjects at hand, no matter how complex. Very often, António would detect bugs, small loopholes, or even usability weaknesses in the software, that he tirelessly reported back to the development teams.\n\nThese traits of António made him an excellent technical writer, especially when producing technical content for a very sophisticated product in a fast-paced company such as OutSystems.\n\nBesides these technical capabilities, António also has very strategic and long-term thinking that helped me guide a rather new team through uncharted territory. Along these past months, I relied on António to provide some historical context and to suggest pragmatic solutions to the impromptu challenges that the team faced.\n\nLast but not least, António's remarkable collaboration skills were vital in helping ramp-up new team members and ensuring that the goals of the team were successfully attained.\n\nBesides being an invaluable asset, António is also a fun and inspiring colleague that any team would be lucky to have."
     },
@@ -391,7 +421,7 @@
       "reference": "It's rare to encounter a talent like António, a person any Dev can count in to manage and help the resolution of problems in the project where I had the pleasure of working alongside him. We worked together close to 8 months in a challenging project with changing deadlines, objectives and a difficult client with preconceived ideas about how a functionality should be done.\n\nI was particularly impressed with António's ability to adapt to the management of an ever-changing project, both in terms of deadlines and tasks and sometimes objectives. I think this is a very important capacity for a good project development since all projects have their problems at some point in time.\n\nAntónio earns by this and other reasons my recommendation as an important member of any development team."
     },
     {
-      "name": "João Baptista — IT Consultancy, Energy and Environment Engineering",
+      "name": "João Baptista — OutSystems Developer · IT Application Support",
       "reference": "I have worked with António and he is, with no doubts, someone that I can highly recommend to work with.\n\nHe has an enormous experience on working with OutSystems platform, once he has a very big know-how on topics, for example, to app architecture, UX/UI, performance, security, delivery, coding best practices and dealed with several projects on different client areas.\n\nAntónio is used to deal with complex business logic and is very efficient to provide solutions for problems and requirements.\n\nAntónio has demonstrated to have very high responsibilities and commitment to his duties on his day-by-day, also great capabilities to lead teams, to distribute tasks, to take decisions, to avoid potential problems, to comply deadlines and to motivate his colleagues to grow up on soft skills and hard skills and is always available to help to them for everything they need.\n\nIt was big pleasure to work with António, and I am so grateful to him, once he helped me a lot on my OutSystems journey. Every time I needed, he was able to provide support and passed to me many knowledge bases, hints and tips."
     },
     {

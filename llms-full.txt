@@ -9,7 +9,7 @@
 
 ## Summary
 
-Senior OutSystems Solution Architect with a decade of experience designing, delivering, and scaling enterprise applications. OutSystems Champion since 2022 and Architecture Specialist (O11 + ODC) since 2022 — with 3+ years of formal architecture practice leadership across KinetIT and Babel (Top OutSystems Partner Worldwide). Career spans R&D engineering at OutSystems, delivery management for enterprise consultancies, and current Solution Architect role at Babel.
+Senior OutSystems Solution Architect with a decade of experience designing, delivering, and scaling enterprise applications. OutSystems Champion since 2022 and Architecture Specialist (O11 + ODC) since 2022 — with 3+ years of formal architecture practice leadership across KinetIT and Babel (Top OutSystems Partner Worldwide). Career spans R&D engineering at OutSystems, delivery management for enterprise consultancies, solution architecture at Babel, and independent OutSystems consulting since September 2026.
 
 ## Contact
 
@@ -36,7 +36,7 @@ A select community recognition awarded to a small number of OutSystems experts w
 
 I'm a senior software engineer and architect with a decade of building scalable web and mobile applications — most of that time spent close to the OutSystems platform, from inside R&D to leading delivery teams for enterprise clients.
 
-I've shipped product features at OutSystems itself, set the technical direction for delivery teams as a Delivery Manager, and now design and audit enterprise architectures at Babel. The thread through all of it: turning ambiguous business problems into systems that are robust, fast to evolve, and a pleasure to maintain.
+I've shipped product features at OutSystems itself, set the technical direction for delivery teams as a Delivery Manager, designed and audited enterprise architectures at Babel, and now work as a freelance OutSystems consultant. The thread through all of it: turning ambiguous business problems into systems that are robust, fast to evolve, and a pleasure to maintain.
 
 Beyond the code, I care about how teams work. I've built knowledge bases, run certification tracks, mentored developers into seniors, and aligned stakeholders around technical decisions that actually stick.
 
@@ -60,8 +60,14 @@ Based in Lisbon, where I live with my wife and three kids — they are the reaso
 
 ## Experience
 
+### OutSystems Consultant — Freelance
+*Sep 2026 — Present · Lisbon, Portugal · Current*
+
+Independent OutSystems consultant.
+
+
 ### Architect · LowCode · Babel · CMVM — Comissão do Mercado de Valores Mobiliários
-*Sep 2025 — Present · Lisbon, Portugal · Current*
+*Sep 2025 — Sep 2026 · Lisbon, Portugal*
 Company: https://www.babelgroup.com/
 Client industry: Public sector · Financial regulation
 Client: Portuguese securities and capital markets regulator — supervises listed companies, investment funds, and financial intermediaries operating in Portugal.
@@ -77,8 +83,8 @@ Architected OutSystems solutions for the Portuguese securities/capital-markets r
 - Validated architecture and design decisions against OutSystems best practices (Architecture Canvas, 4-Layer Canvas) and CMVM's internal standards.
 - Supported delivery teams on complex technical challenges — legacy-system integrations, large-data processing, regulatory business-rule implementation.
 
-### OutSystems Architect · Practice & cross-engagement support — Babel
-*Jun 2024 — Present · Lisbon, Portugal · Current*
+### OutSystems Lead Architect · Practice & cross-engagement support — Babel
+*Jun 2024 — Sep 2026 · Lisbon, Portugal*
 Company: https://www.babelgroup.com/
 
 Architectural leadership across Babel's OutSystems practice in parallel with named client engagements — cross-account audits, pre-sales architecture, mentoring, and contribution to firm-wide platform recognition.
@@ -324,7 +330,64 @@ A community session on AI-assisted development with OutSystems — new approache
 
 ## Recommendations
 
-5 LinkedIn recommendations on file.
+10 LinkedIn recommendations on file.
+
+### Ricardo Candeias — B2B Marketing Manager
+*Worked with António on the same team · September 2026*
+
+I had the pleasure of working closely with António at Babel, where we collaborated on several initiatives around OutSystems.
+
+As a Solutions Architect and OutSystems Champion, António combines strong technical expertise with a great ability to communicate complex topics in a clear and accessible way. Across events, partner initiatives, content and other joint activities, I could always count on his knowledge, availability and collaborative approach.
+
+More than a great technical professional, António is someone who is genuinely easy to work with: proactive, reliable and always willing to contribute to making things happen.
+
+It was a pleasure working alongside him, and I would gladly recommend António to any team looking for strong OutSystems expertise combined with a truly collaborative mindset.
+
+### Carlos Alexandrino — Strategic Delivery Director at Moxie
+*Managed António directly · September 2026*
+
+I had the privilege of working directly with António Pereira for around seven years, from 2019 to 2026 at KinetIT/Babel, where I worked mainly as Delivery Director and António was part of my direct team.
+
+Throughout this journey, António took on several responsibilities, from Tech Lead and Delivery Manager to becoming one of our key Architects in recent years. In every role, he showed outstanding commitment, technical expertise, and a consistent focus on creating robust, high-quality solutions truly aligned with product and client needs.
+
+At KinetIT, he also played a very important role in the OutSystems Success initiative, a cross-functional team focused on supporting the success of both projects and people. He actively contributed to technical support for project teams, training programmes, and the continuous evolution of our practices.
+
+What I value most about António, however, goes beyond his technical ability. He is someone who gets involved, looks at the company as a whole, and constantly aims to raise the bar. He challenged me, pushed me to do better, and was a source of support during the most demanding moments. His contribution was fundamental to helping us consistently rank among the top OutSystems partners worldwide.
+
+I am deeply grateful for the years we worked together and for the growth we experienced as people, professionals, and organisations. I am certain António will continue to be a key asset to every company and team fortunate enough to benefit from his talent and dedication.
+
+### Nélio Dionísio — Senior OutSystems Developer
+*Reported to António directly · September 2026*
+
+It is a true privilege to write this recommendation for António.
+
+During our time working together at Babel, he was much more than a manager; he was an outstanding leader, a dedicated mentor, and a great friend. Over his 7 years with the company, he consistently fostered a fantastic work environment, always ready to tackle daily challenges as a team and support those around him.
+
+I can confidently say he was a leader of excellence who truly brought out the best in his colleagues. It was an absolute pleasure to work alongside him, and he will be deeply missed by the team.
+
+Any organization would be incredibly lucky to have António, and I wish him the absolute best in his future professional endeavors.
+
+### Tiago Neto — IT Project Manager
+*Worked with António on the same team · September 2026*
+
+Working with António means working with someone who genuinely enjoys technology and has a deep understanding of how things work.
+
+As an OutSystems Architect, António has extensive knowledge of the platform and a strong ability to design solutions with the bigger picture in mind. What has always stood out to me, however, is that his technical expertise goes far beyond OutSystems. He has a genuine curiosity for technology, solid knowledge of Artificial Intelligence, and is constantly exploring new technologies, architectures, and approaches to solving complex problems.
+
+Beyond his technical expertise, António is an excellent colleague — always willing to share knowledge, exchange ideas, challenge different perspectives, and help find the right solution, even when the challenge goes beyond his usual area of expertise.
+
+He is the kind of professional who brings real value to any team, not only because of what he already knows, but also because of his constant drive to learn, explore, and evolve. I would highly recommend António to any team or organisation.
+
+### João Gomes da Silva — OutSystems Developer at Babel
+*Reported to António directly · September 2026*
+
+I had the pleasure of working with António at Kinet IT and Babel, and he was one of the people who had the biggest impact on my development as an OutSystems developer when I was just getting started.
+
+When I was starting out, he taught me most of what I know about OutSystems, especially on the Reactive side, as well as things like client-side and server-side security and architecture. What I appreciated most was that he never just showed me how to do something — he took the time to explain why it should be done that way, which helped me build a much stronger foundation as a developer.
+
+Beyond the technical side, he has also been an excellent mentor and manager. I always appreciated his guidance, trust, and willingness to challenge me to improve.
+
+I'm really grateful for everything he's taught me and for the support he's given me over the years, and I would happily recommend him to anyone lucky enough to work with him.
 
 ### Paulo Ribeiro — Senior Technical Writer at OutSystems
 *Managed António directly · November 2016*
@@ -354,7 +417,7 @@ I was particularly impressed with António's ability to adapt to the management 
 
 António earns by this and other reasons my recommendation as an important member of any development team.
 
-### João Baptista — IT Consultancy at Energy and Environment Engineering
+### João Baptista — OutSystems Developer · IT Application Support
 *Worked with António on the same team · January 2024*
 
 I have worked with António and he is, with no doubts, someone that I can highly recommend to work with.
@@ -397,7 +460,7 @@ If given the opportunity I would really enjoy working with António again!
 
 ### What is António currently doing?
 
-António is OutSystems Architect at Babel Group in Lisbon, Portugal (since June 2024). He designs and audits OutSystems enterprise solutions, provides architectural guidance, and mentors delivery teams.
+António has worked as a freelance OutSystems consultant, based in Lisbon, Portugal, since September 2026. Before that he was OutSystems Lead Architect at Babel (June 2024 to September 2026), where he designed and audited enterprise solutions, provided architectural guidance, and mentored delivery teams.
 
 ### How can a recruiter or hiring manager contact António?
 
